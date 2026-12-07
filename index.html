@@ -5,49 +5,67 @@
   
   <meta name="author" content="Soumitri Chattopadhyay">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#171b20" media="(prefers-color-scheme: dark)">
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem("theme");
+        if (saved === "dark" || saved === "light") document.documentElement.setAttribute("data-theme", saved);
+      } catch (error) {}
+    })();
+  </script>
   
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" type="text/css" href="style.css">
   <link rel="stylesheet" type="text/css" href="stylesheet.css">
-	<!-- <link rel="icon" href="assets/Soumitri_circle_cvpr.png"> -->
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,400;0,700;1,400;1,700&display=swap">
+	
 </head>
 
 <body>
-  <table style="width:100%;max-width:800px;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
+  <nav class="section-nav" aria-label="Sections">
+    <a href="#news">News</a>
+    <a href="#preprints">Preprints</a>
+    <a href="#publications">Publications</a>
+    <a href="#services">Service</a>
+    <button class="theme-toggle" type="button" aria-label="Switch color theme">
+      <svg class="theme-icon theme-icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.75"/><path d="M12 2.8v2.4M12 18.8v2.4M2.8 12h2.4M18.8 12h2.4M5.4 5.4l1.7 1.7M16.9 16.9l1.7 1.7M18.6 5.4l-1.7 1.7M7.1 16.9l-1.7 1.7" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"/></svg>
+      <svg class="theme-icon theme-icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M15.2 3.4a8.4 8.4 0 1 0 5.4 12.5A7.1 7.1 0 0 1 15.2 3.4z" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round"/></svg>
+    </button>
+  </nav>
+  <table style="width:100%;max-width:1100px;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
     <tr style="padding:0px">
       <td style="padding:0px">
-        <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
+        <table class="profile-table" style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
           <tr style="padding:0px">
             <td style="padding:2.5%;width:63%;vertical-align:middle">
               <p style="text-align:center">
                 <name><b>Soumitri Chattopadhyay</b></name>
               </p>
               <p>
-                I am a <s>1st</s><s>2nd</s><s>3rd</s> 4th year Ph.D. student at <b>UC San Diego</b>, Dept. of <b>Computer Science and Engineering</b>.
+                I am a 4th year Ph.D. student at <b>UC San Diego</b>, Dept. of <b>Computer Science and Engineering</b>.
                 I am a part of the <strong><a href="https://cseweb.ucsd.edu/~mniethammer/people/">Biomedical Image Analysis Group</a></strong>, advised by <strong><a href="https://scholar.google.com/citations?user=KqtBi6MAAAAJ">Prof. Marc Niethammer</a></strong>. 
-                Currently, I am broadly working on multimodal learning and foundational models for 3D medical image analysis. </p>
+                Currently, I am working on quantitative 3D/4D information extraction from medical images for patient-specific digital twin modelling. Previously, I worked on multimodal segmentation and biomarker extraction from heterogeneous medical images.</p>
                 
                 <p>
-                My research interests broadly encompass multimodal learning for heterogeneous 2D/3D medical imaging tasks. I transferred to <b>UCSD</b> from <b>UNC Chapel Hill</b> in Fall '25, where I was a CS PhD student previously. In Summer of '24, 
+                I transferred to <b>UCSD</b> from <b>UNC Chapel Hill</b> in Fall '25, where I was a CS PhD student previously. In Summer of '24, 
                 I was a research intern at <strong><a href="https://nusci.csl.sri.com" target="_blank">SRI International</a></strong>, working with <strong><a href="https://scholar.google.com/citations?hl=en&user=N9eSuR4AAAAJ&view_op=list_works&sortby=pubdate" target="_blank">Anirban Roy</a></strong> on multimodal diffusion models for decoding fMRI to visual content. 
-                I also collaborate with <strong><a href="https://cs.unc.edu/~cpk" target="_blank">Prof. Praneeth Chakravarthula</a></strong> of UNC Chapel Hill on unified image restoration and <strong><a href="https://scholar.google.com/citations?hl=en&user=92pWl-AAAAAJ">Prof. Josep Llados</a></strong> of CVC Barcelona on multimodal document understanding.
+                I also collaborate with <strong><a href="https://cs.unc.edu/~cpk" target="_blank">Prof. Praneeth Chakravarthula</a></strong> of UNC Chapel Hill on computational photography and <strong><a href="https://scholar.google.com/citations?hl=en&user=92pWl-AAAAAJ">Prof. Josep Llados</a></strong> of CVC Barcelona on document understanding.
                 </p>
 
-                <p>I have also been fortunate enough to have collaborated with several research groups and academic institutions during my undergrad years: <a href="https://scholar.google.com/citations?user=2_z_CogAAAAJ&hl=en" target="_blank">Prof. Umapada Pal</a> 
-                  and <a href="https://scholar.google.com/citations?hl=en&user=8pffuA4AAAAJ&view_op=list_works" target="_blank">Prof. Saumik Bhattacharya</a> 
-                  at <a href="https://www.isical.ac.in/~cvpr/CVPR-WebSite/faculty.html" target="_blank">CVPR Unit, Indian Statistical Institute, Kolkata;  
+                <p>I have also been fortunate enough to have collaborated with several research groups and academic institutions during my undergraduate years: 
+                  <a href="https://scholar.google.com/citations?user=2_z_CogAAAAJ&hl=en" target="_blank">Prof. Umapada Pal</a> at 
+                  <a href="https://www.isical.ac.in/~cvpr/CVPR-WebSite/faculty.html" target="_blank">CVPR Unit, Indian Statistical Institute, Kolkata</a>; 
+                  <a href="https://scholar.google.com/citations?hl=en&user=8pffuA4AAAAJ&view_op=list_works" target="_blank">Prof. Saumik Bhattacharya</a> at
+                  <a href="https://ecdept.iitkgp.ac.in/research-areas.php" target="_blank">IIT Kharagpur</a>; 
                     <a href="https://scholar.google.com/citations?hl=en&user=yHQIFFMAAAAJ&view_op=list_works" target="_blank">Prof. Jose Dolz</a> at 
-                    <a href="https://www.etsmtl.ca/unites-de-recherche/livia/equipe/etudiants" target="_blank">ETS Montreal</a>; 
+                    <a href="https://www.etsmtl.ca/unites-de-recherche/livia/equipe/etudiants" target="_blank">ETS Montreal</a>; and 
                     <a href="https://scholar.google.com/citations?hl=en&user=irZFP_AAAAAJ" target="_blank">Prof. Yi-Zhe Song</a> at 
                     <a href="https://sketchx.ai" target="_blank">SketchX Lab, CVSSP, University of Surrey</a>.</p>
-                    
-                <!-- My final year project is being advised by <a href="https://scholar.google.com/citations?view_op=list_workshl=en&user=8DWl-GcAAAAJ" target="_blank">Prof. Samiran Chattopadhyay</a>, where I am working on Federated Learning for computer vision under low-supervision. -->
-              <!-- <p>
-                I completed my Bachelors (B.E.) in June '23 majoring in Information Technology at <a href="http://www.jaduniv.edu.in" target="_blank">Jadavpur University</a>, India. During my undergrad,
-                I was a research intern at <a href="https://www.isical.ac.in/~cvpr/CVPR-WebSite/faculty.html" target="_blank">CVPR Unit, Indian Statistical Institute, Kolkata</a> under <a href="https://scholar.google.com/citations?user=2_z_CogAAAAJ&hl=en" target="_blank">Prof. Umapada Pal</a> and <a href="https://scholar.google.com/citations?hl=en&user=8pffuA4AAAAJ&view_op=list_works" target="_blank">Prof. Saumik Bhattacharya</a> on self-supervised learning for various computer vision problems. <!-- including signature verification, writer identification, image dehazing and medical image segmentation. -->
-                <!-- As a recipient of the <a href="https://www.mitacs.ca/en/programs/globalink/globalink-research-internship" target="_blank">Mitacs Globalink Research Internship</a>, I spent the Summer of '22 at <a href="https://www.etsmtl.ca/unites-de-recherche/livia/equipe/etudiants" target="_blank">Ecole de technologie superieure (ETS) Montreal</a>, where I worked with <a href="https://scholar.google.com/citations?hl=en&user=yHQIFFMAAAAJ&view_op=list_works" target="_blank">Prof. Jose Dolz</a> on unpaired multi-modal medical image segmentation.
-                I have also worked as a research assistant at <a href="https://sketchx.ai" target="_blank">SketchX Lab, University of Surrey</a>, advised by <a href="https://scholar.google.com/citations?hl=en&user=irZFP_AAAAAJ" target="_blank">Prof. Yi-Zhe Song</a>, on fine-grained sketch-based image retrieval under limited data constraints.
-                Prior to these, I worked with <a href="https://scholar.google.com/citations?hl=en&user=LctgJHoAAAAJ&view_op=list_works&sortby=pubdate" target="_blank">Prof. Pawan Kumar Singh</a> and <a href="https://scholar.google.co.in/citations?hl=en&user=bDj0BUEAAAAJ&view_op=list_works" target="_blank">Prof. Ram Sarkar</a> on nature-inspired optimization for medical imaging and speech emotion recognition. -->
-              <!-- </p> -->
+
               <p>I have published at <em>top-tier</em> <b>computer vision / medical imaging / signal processing</b> conferences, such as <conf style="color:navy"><em><b>CVPR, WACV, MICCAI, BMVC, ISBI, ICIP and ICASSP</b></em></conf>.</p>
 
               <p style="text-align:center">
@@ -58,13 +76,10 @@
                 <a href="https://github.com/soumitri2001/" target="_blank">GitHub</a> &nbsp/&nbsp
                 <a href="https://www.linkedin.com/in/soumitri-chattopadhyay/" target="_blank">LinkedIn</a> 
               </p>
-              <!-- <p>
-                <a class="button" style="color: rgb(255, 165, 0); --darkreader-inline-color:#b47422;" data-darkreader-inline-color=""><strong style="font-size:12px">Note</strong></a>
-                <conf style="color:rgb(144, 12, 12); font-size:15px">I am actively looking for a research internship position for Summer/Fall 2026. Please feel free to contact me if you have an opening!</conf>
-              </p> -->
+              
             </td>
             <td style="padding:2.5%;width:70%;max-width:70%">
-            <img style="width:100%;max-width:100%" alt="profile photo" src="assets/soumitri-PORTRAIT.jpg" class="hoverZoomLink">
+            <img style="width:100%;max-width:100%;height:auto" alt="profile photo" src="assets/thumbs/soumitri-PORTRAIT.webp" width="900" height="900" class="hoverZoomLink" fetchpriority="high" decoding="async">
             </td>
           </tr>
         </tbody></table>
@@ -80,36 +95,17 @@
         <table width="100%" border="0" cellspacing="0" cellpadding="20">
           <tr>
             <td class="customfsize" align="center">
-              <img src="assets/institutions.png">
+              <img src="assets/thumbs/institutions.webp" alt="" width="900" height="123" style="width:100%;height:auto" loading="lazy" decoding="async">
             </td>
           </tr>
         </table>
-  
-  <!--  -->
 
-        <!-- <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
-            <tr>
-            <td style="padding:5px;width:100%;vertical-align:middle">
-              <div style="border-bottom: 1px solid #aaaaaa;"><heading>Research Interests</heading></div>
-              <p>
-                My research background focuses on <b>Computer Vision</b> under limited supervision <b>(Semi/Self-supervised Learning)</b>, <b>Multimodal Learning</b>, <b>Medical Imaging</b> and <b>Sketch Analysis</b>. I take particular interest in <strong>multimodal</strong> setups for low-resource tasks.  I also occasionally work on <b>audio/language</b> processing. 
-              </p> -->
-              <!-- <p>
-                <a class="button" style="color: rgb(255, 165, 0); --darkreader-inline-color:#b47422;" data-darkreader-inline-color=""><strong style="font-size:12px">Note</strong></a>
-                I am looking for a <b>PhD position</b> starting <b>Fall 2023</b>. Please contact me via email if you have any potential opportunity!
-              </p> -->
-            <!-- </td>
-          </tr>
-        </tbody></table> -->
-
-<!--  -->
-        
         <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
           <tr>
           <td style="padding:5px;width:100%;vertical-align:middle">
-            <div style="border-bottom: 1px solid #aaaaaa;"><heading>News</heading></div>
+            <div style="border-bottom: 1px solid #aaaaaa;"><heading id="news">News</heading></div>
             <div style="width:100%;height:200px;overflow-y:scroll">
-            <ul id="news" >
+            <ul>
               <li><sup>
                 <font color="red"><strong>New!!</strong></font>
               </sup>[Oct '26]&nbsp; <b><em>One</em></b> paper <u>accepted</u> at <b>WACV 2027</b>!</li>
@@ -122,96 +118,113 @@
               <li><sup>
               </sup>[Mar '26]&nbsp; <b><em>One</em></b> paper accepted at <b>CV4Clinic Workshop @ CVPR 2026</b> as an <b>Oral</b> presentation!</li>
               <li><sup>
-                <!-- <font color="red"><strong>New!!</strong></font> -->
+                
               </sup>[Jan '26]&nbsp; <b><em>One</em></b> paper accepted at <b>ISBI 2026</b> as an <b>Oral</b> presentation!</li>
               <li><sup>
-                <!-- <font color="red"><strong>New!!</strong></font> -->
+                
               </sup>[Nov '25]&nbsp; <b><em>One</em></b> paper accepted at <b>WACV 2026</b> as an <b>Oral</b> presentation!</li>
               <li><sup>
-                <!-- <font color="red"><strong>New!!</strong></font> -->
+                
               </sup>[Sept '25]&nbsp; Transferred to <b>UC San Diego</b> to continue my PhD at the <b>Computer Science and Engineering</b> department</b>.</li>
               <li><sup>
-                <!-- <font color="red"><strong>New!!</strong></font> -->
+                
               </sup>[Jul '24]&nbsp; <b><em>One</em></b> paper accepted at <b>BMVC 2024</b> as an <b>Oral</b> presentation!</li>
               <li><sup>
-                <!-- <font color="red"><strong>New!!</strong></font> -->
+                
               </sup>[May '24]&nbsp; Joined <strong>SRI International</strong> as a research intern! Working with <a href="https://scholar.google.com/citations?hl=en&user=N9eSuR4AAAAJ&view_op=list_works&sortby=pubdate" target="_blank">Anirban Roy</a> on multimodal diffusion models for brain decoding.</li>
               <li><sup>
-                <!-- <font color="red"><strong>New!!</strong></font> -->
+                
               </sup>[Aug '23]&nbsp; <b><em>One</em></b> paper accepted at <b>BMVC 2023</b>!</li>
               <li><sup>
-                <!-- <font color="red"><strong>New!!</strong></font> -->
+                
               </sup>[Aug '23]&nbsp; Started my <b>PhD</b> in <b>Computer Science</b> at <b>UNC Chapel Hill</b>.</li>
-              <!-- <li><sup>
-                <font color="red"><strong>New!!</strong></font>
-              </sup>[Jun '23]&nbsp; <b><em>One</em></b> paper accepted at <b>IEEE ICIP 2023</b>!</li>
-              <li>[May '23]&nbsp; <b><em>One</em></b> paper accepted at <b>INTERSPEECH 2023</b> as an <b>Oral</b> presentation!</li>
-              <li>[Apr '23]&nbsp; <b><em>One</em></b> paper accepted at <b>ECV Workshop @ CVPR 2023</b> as an <b>Oral</b> presentation!</li>
-              <li>[Feb '23]&nbsp; <b><em>One</em></b> paper accepted at <b>CVPR 2023</b>!</li>
-              <li>[Feb '23]&nbsp; <b><em>One</em></b> paper accepted at <b>ICASSP 2023</b>!</li> -->
-              <!-- <li>[Dec '22]&nbsp; Selected for participation at <a href="https://sites.google.com/view/researchweek2023/home" target="_blank"><b>Research Week with Google 2023</b></a>!</li> -->
-              <!-- <li><sup>
-                <font color="red"><strong>New!!</strong></font>
-              </sup>[Nov '22]&nbsp; New blog on <a href="https://heartbeat.comet.ml/sketches-in-computer-vision-74e6d8d84bee" target="_blank"><b>Sketches in Computer Vision</b></a> is out!</li>
-              <li><sup>
-                <font color="red"><strong>New!!</strong></font>
-              </sup>[July '22]&nbsp; New blog on <a href="https://heartbeat.comet.ml/handwritten-signature-verification-9f7f9c5df008" target="_blank"><b>Handwritten Signature Verification</b></a> is out!</li> -->
-              <!-- <li>[June '22]&nbsp; <b><em>One</em></b> paper accepted at <b>IEEE ICIP 2022</b> as an <b>Oral</b> presentation!</li> -->
-              <!-- <li>[May '22]&nbsp; <b><em>One</em></b> paper accepted at <b>ICPR 2022</b>!</li> -->
-              <!-- <li>[May '22]&nbsp; Started my <b>Research Internship</b> at LIVIA, ETS Montreal under Prof. Jose Dolz.</li> -->
-              <!-- <li>[March '22]&nbsp; Won <b>Best Paper Award</b> (Track: Deep Learning) at <b>MISP 2022</b>!</li> -->
-              <!-- <li>[Dec '21]&nbsp; Selected for <b>Mitacs Globalink Research Internship</b> for Summer of 2022!</li> -->
-              <!-- <li>[Nov '21]&nbsp; Accepted as a <b>Research Intern</b> at <b>CVPR Unit, ISI Kolkata</b> under Prof. Umapada Pal!</li>
-              <li>[Sept '21]&nbsp; Paper accepted for publication in International Journal of Intelligent Systems, Wiley <b>(IF: 8.993)</b>!</li>
-              <li>[July '21]&nbsp; Started working as a <b>Research Assistant</b> at <b>SketchX Lab, University of Surrey</b> under Prof. Yi-Zhe Song.</li>
-              <li>[Feb '21]&nbsp; Joined CMATER Lab, Jadavpur University as a student researcher under Prof. Ram Sarkar.</li> -->
+
             </ul></div>
           </td>
         </tr>
       </tbody></table>
-<!--  -->
-<!--  -->
-    
+
       <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
         <tr>
         <td style="padding:10px;width:100%;vertical-align:middle">
-          <div style="border-bottom: 1px solid #aaaaaa;"><heading>Recent Submissions/Preprints</heading> (* denotes equal contribution)</div>
+          <div style="border-bottom: 1px solid #aaaaaa;"><heading id="preprints">Recent Submissions/Preprints</heading> (* denotes equal contribution)</div>
           </td>
         </tr>
       </tbody></table>
 
-<!--  -->
-
-
-
-<table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
+<table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;" class="publication-table"><tbody>
   <tr>
     <td style="padding:5px;width:25%;vertical-align:middle">
       <div class="one">
-        <div class="two" id='medsegqc'><img src='assets/medsegqc.png' width="240" height="120" style="box-shadow: rgb(136, 136, 136) 3px 3px 6px;"></div>
-        <img src='assets/medsegqc.png' width="240" height="120">          
+        <div class="two" id='drone'></div>
+        <img src='assets/thumbs/drone.webp' width='220' height='132' alt='' loading='lazy' decoding='async'>          
     </td>
     <td style="padding:20px;width:75%;vertical-align:middle">
       <a href="#" target="_blank">
         <papertitle>
-          MedSegQC: A Data-driven Approach for Quality Assessment of 3D Medical Image Segmentation
+          DRONE: Diffractive Optical Neural Networks for Ultra-Light-Weight Medical Image Segmentation
         </papertitle>
       </a>
-      <br><br><strong>Soumitri Chattopadhyay</strong>, Basar Demir, Yinzhu Jin, Marc Niethammer<br>
+      <br><br><strong>Soumitri Chattopadhyay</strong>, Yujie Wang, Debabrata Mandal, Basar Demir, Marc Niethammer, Praneeth Chakravarthula
+      <br><br>
+      <a href="https://arxiv.org/abs/2612.01070" target="_blank">arXiv</a>
+      /
+      <a href="https://github.com/ucsdbiag/DRONE" target="_blank">Code</a>
       <p></p>
-      <p> <font color="red"><strong></strong>Under review. Details coming soon!</font>
+      <p> 
+        While deep convolutional neural networks have revolutionized medical image segmentation, 
+        their reliance on power-intensive processors creates a bottleneck for real-time point-of-care diagnostics. 
+        To bypass this, we propose a hybrid opto-electronic framework that offloads high-dimensional feature extraction 
+        directly into the system's physical optics via a diffractive optical neural network (ONN). By leveraging the physical properties of light 
+        such as diffraction and interference, this model executes complex spatial convolutions at the speed of light with near-zero energy consumption. 
+        We introduce several optical architectural variants, and demonstrate through physically grounded simulations that hybrid opto-electronic neural 
+        networks achieve competitive performance against state-of-the-art lightweight electronic networks alone on skin lesion segmentation tasks. 
+        This work establishes a scalable "digital twin" for future medical devices that compute natively within the imaging optics, 
+        enabling high-resolution, sub-nanosecond latency inference at the edge device.
       </p>
       </tr>   
 </tbody></table>
 
-
-
-<table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
+<table class="publication-table highlight" style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
   <tr>
     <td style="padding:5px;width:25%;vertical-align:middle">
       <div class="one">
-        <div class="two" id='unscar'><img src='assets/unscar.png' width="220" height="200" style="box-shadow: rgb(136, 136, 136) 3px 3px 6px;"></div>
-        <img src='assets/unscar.png' width="220" height="200">          
+        <div class="two" id='uniatlas'></div>
+        <img src='assets/thumbs/uniatlas.webp' width='220' height='132' alt='' loading='lazy' decoding='async'>          
+    </td>
+    <td style="padding:20px;width:75%;vertical-align:middle">
+      <a href="https://arxiv.org/abs/2612.01417" target="_blank">
+        <papertitle>
+          uniAtlas: Training-Free Universal Multimodal Atlas Building
+        </papertitle>
+      </a>
+      <br><br>Basar Demir, Wei Teng Kwan, <strong>Soumitri Chattopadhyay</strong>, Thomas Hastings Greer, Yinzhu Jin, Lin Tian, Marc Niethammer
+      <br><br>
+      <a href="https://arxiv.org/abs/2612.01417" target="_blank">arXiv</a>
+      /
+      <a href="https://github.com/ucsdbiag/uniAtlas" target="_blank">Code</a>
+      <p></p>
+      <p> 
+        Multimodal atlases provide a common coordinate system for analyzing images acquired with different imaging protocols while retaining a separate intensity image for each modality. 
+        However, atlas building often requires costly iterative optimization or dataset-specific network training, which limits its scalability across anatomies and modalities. 
+        Existing multimodal atlas building typically requires paired acquisitions. 
+        We propose uniAtlas, a training-free framework that uses a registration foundation model to build monomodal and multimodal atlases, and the first approach to jointly construct modality-specific atlases from unpaired multimodal datasets. 
+        For multimodal data, uniAtlas registers every image to the atlases of all modalities and updates each atlas only from images of its own modality. 
+        This procedure enables atlases to share one anatomical coordinate system, while each atlas keeps the appearance of its modality. 
+        Optional instance optimization and segmentation guidance further improve anatomical correspondence while keeping the shared registration model fixed. 
+        We evaluate uniAtlas on eight monomodal and multimodal datasets covering brain, abdominal, lung, and knee anatomy across CT and multiple MRI sequences. 
+        The jointly built multimodal atlases enable direct cross-modality segmentation transfer without atlas-to-atlas registration, achieving 79.1% mean cross-modality Dice compared to 66.3% for ANTs, and rising to 85.0% with instance optimization and segmentation guidance. 
+        For monomodal atlas building, uniAtlas outperforms the strongest baseline by 9.4 Dice points on average.
+      </p>
+      </tr>   
+</tbody></table>
+
+<table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;" class="publication-table"><tbody>
+  <tr>
+    <td style="padding:5px;width:25%;vertical-align:middle">
+      <div class="one">
+        <div class="two" id='unscar'></div>
+        <img src='assets/thumbs/unscar.webp' width='220' height='132' alt='' loading='lazy' decoding='async'>          
     </td>
     <td style="padding:20px;width:75%;vertical-align:middle">
       <a href="https://arxiv.org/abs/2603.07406" target="_blank">
@@ -219,7 +232,8 @@
           UnSCAR: Universal, Scalable, Controllable, and Adaptable Image Restoration
         </papertitle>
       </a>
-      <br><br>Debabrata Mandal, <strong>Soumitri Chattopadhyay</strong>, Yujie Wang, Marc Niethammer, Praneeth Chakravarthula<br>
+      <br><br>Debabrata Mandal, <strong>Soumitri Chattopadhyay</strong>, Yujie Wang, Marc Niethammer, Praneeth Chakravarthula
+      <br><br>
       <p></p>
       <p>
         Universal image restoration aims to recover clean images from arbitrary real-world degradations using a single inference model. 
@@ -234,48 +248,14 @@
       </tr>   
 </tbody></table>
 
-<!-- <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
-  <tr>
-    <td style="padding:5px;width:25%;vertical-align:middle">
-      <div class="one">
-        <div class="two" id='arxiv01'><img src='assets/arxiv01.png' width="200" style="box-shadow: rgb(136, 136, 136) 3px 3px 6px;"></div>
-        <img src='assets/arxiv01.png' width="200">          
-    </td>
-    <td style="padding:20px;width:75%;vertical-align:middle">
-      <a href="https://arxiv.org/abs/2503.22862" target="_blank">
-        <papertitle>
-          Zero-shot Domain Generalization of Foundational Models for 3D Medical Image Segmentation: An Experimental Study
-        </papertitle>
-      </a>
-      <br><br><strong>Soumitri Chattopadhyay</strong>, Basar Demir, Marc Niethammer<br>
-      <!-- <conf><em>British Machine Vision Conference ( <b>BMVC</b> ), 2024</em></conf> <font color="red"><strong>(Oral presentation)</strong></font> -->
-      <!-- <br><br> -->
-      <!-- <a href="https://arxiv.org/pdf/2503.22862" target="_blank">arXiv</a> -->
-      <!-- <a href="https://soumitri2001.github.io/GCPL" target="_blank">Project Page</a> -->
-      <!-- <p></p>
-      <p>
-        Domain shift, caused by variations in imaging modalities and acquisition protocols, limits model generalization in medical image segmentation. 
-        While foundation models (FMs) trained on diverse large-scale data hold promise for zero-shot generalization, their application to volumetric medical data remains underexplored. 
-        In this study, we examine their ability towards domain generalization (DG), by conducting a comprehensive experimental study encompassing 6 medical segmentation FMs and 12 public datasets spanning multiple modalities and anatomies. 
-        Our findings reveal the potential of promptable FMs in bridging the domain gap via smart prompting techniques. Additionally, by probing into multiple facets of zero-shot domain generalization, 
-        we offer valuable insights into the viability of foundational models for generalizing across domains and identify promising avenues for future research.
-        </p>
-<!-- </tbody></table> -->
-
-
-<!--  -->
-<!--  -->
-
 <br>
       <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
         <tr>
         <td style="padding:10px;width:100%;vertical-align:middle">
-          <div style="border-bottom: 1px solid #aaaaaa;"><heading>Selected Publications</heading> (* denotes equal contribution)</div>
+          <div style="border-bottom: 1px solid #aaaaaa;"><heading id="publications">Selected Publications</heading> (* denotes equal contribution)</div>
           </td>
         </tr>
       </tbody></table>
-
-<!--  -->
 
 <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
   <tr>
@@ -285,12 +265,12 @@
   </tr>
 </tbody></table>
 
-<table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
+<table class="publication-table highlight" style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
   <tr>
     <td style="padding:5px;width:25%;vertical-align:middle">
       <div class="one">
-        <div class="two" id='unimedmics'><img src='assets/unimedmics.png' width="240" height="120" style="box-shadow: rgb(136, 136, 136) 3px 3px 6px;"></div>
-        <img src='assets/unimedmics.png' width="240" height="120">          
+        <div class="two" id='unimedmics'></div>
+        <img src='assets/thumbs/unimedmics.webp' width='220' height='132' alt='' loading='lazy' decoding='async'>          
     </td>
     <td style="padding:20px;width:75%;vertical-align:middle">
       <a href="#" target="_blank">
@@ -301,6 +281,8 @@
       <br><br><strong>Soumitri Chattopadhyay</strong>, Yinzhu Jin, Basar Demir, Marc Niethammer<br>
       <conf><em><b>WACV 2027</b> </em></conf> <font color="red"><strong>(accepted)</strong></font>
       <br><br>
+      <a href="https://arxiv.org/abs/2612.01001" target="_blank">arXiv</a>
+      /
       <a href="https://github.com/ucsdbiag/UniMedMICS" target="_blank">Code</a>
       <p>
         In-context segmentation promises to segment novel structures from a single annotated exemplar, 
@@ -320,12 +302,12 @@
       </tr>   
 </tbody></table>
 
-<table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
+<table class="publication-table highlight" style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
   <tr>
     <td style="padding:5px;width:25%;vertical-align:middle">
       <div class="one">
-        <div class="two" id='ummsegfm'><img src='assets/miccai26.png' width="240" height="120" style="box-shadow: rgb(136, 136, 136) 3px 3px 6px;"></div>
-        <img src='assets/miccai26.png' width="240" height="120">          
+        <div class="two" id='ummsegfm'></div>
+        <img src='assets/thumbs/miccai26.webp' width='220' height='132' alt='' loading='lazy' decoding='async'>          
     </td>
     <td style="padding:20px;width:75%;vertical-align:middle">
       <a href="https://link.springer.com/chapter/10.1007/978-3-032-38085-2_55" target="_blank">
@@ -351,12 +333,12 @@
       </tr>   
 </tbody></table>
 
-<table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
+<table class="publication-table highlight" style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
   <tr>
     <td style="padding:5px;width:25%;vertical-align:middle">
       <div class="one">
-        <div class="two" id='progression'><img src='assets/progression.png' width="220" style="box-shadow: rgb(136, 136, 136) 3px 3px 6px;"></div>
-        <img src='assets/progression.png' width="220">          
+        <div class="two" id='progression'></div>
+        <img src='assets/thumbs/progression.webp' width='220' height='132' alt='' loading='lazy' decoding='async'>          
     </td>
     <td style="padding:20px;width:75%;vertical-align:middle">
       <a href="https://openaccess.thecvf.com/content/CVPR2026W/CV4Clinic2026/papers/Demir_How_Useful_Are_Vision_Foundation_Model_Features_for_Out-of-the-Box_Disease_CVPRW_2026_paper.pdf" target="_blank">
@@ -383,47 +365,46 @@
       </tr>   
 </tbody></table>
 
-<table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
+<table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;" class="publication-table"><tbody>
   <tr>
     <td style="padding:5px;width:25%;vertical-align:middle">
       <div class="one">
-        <div class="two" id='progression'><img src='assets/ecml26.png' width="220" style="box-shadow: rgb(136, 136, 136) 3px 3px 6px;"></div>
-        <img src='assets/ecml26.png' width="220">          
+        <div class="two" id='progression'></div>
+        <img src='assets/thumbs/ecml26.webp' width='220' height='132' alt='' loading='lazy' decoding='async'>          
     </td>
     <td style="padding:20px;width:75%;vertical-align:middle">
       <a href="https://link.springer.com/chapter/10.1007/978-3-032-37676-3_40" target="_blank">
         <papertitle>
-          NoTeS-Bank: Benchmarking Vision-Language Models on Unstructured Academic and Scientific Note-Taking
+          NOTES-BANK: Benchmarking Vision-Language Models on Unstructured Academic and Scientific Note-Taking
         </papertitle>
       </a>
       <br><br>Alloy Das*, Sanket Biswas*, <strong>Soumitri Chattopadhyay</strong>*, Ayush Lodh*, Aniket Pal, Priyanka Banerjee, Nisha Singh, C.V. Jawahar, Josep Llados, Dimosthenis Karatzas<br>
-      <conf><em><b>ECML-PKDD 2026</b> </em></conf> <font color="red"><strong>(Oral presentation)</strong></font>
-      <!-- <p><a href="assets/cv4clinic_poster.pdf" target="_blank">Poster</a></p> -->
+      <conf><em><b>ECML-PKDD 2026</b> </em></conf> <font color="red"><strong>(Oral presentation)</strong></font><br><br>
       <p>
         Understanding and reasoning over academic handwritten notes remains a challenge in document intelligence, 
         particularly for mathematical equations, diagrams, and scientific notations. Existing visual question answering 
         (VQA) benchmarks focus on printed or structured handwritten text, limiting generalization to real-world note-taking. 
-        To address this, we introduce NoTeS-Bank, an evaluation benchmark for Neural Transcription and Search in
-         note-based question answering. NoTeS-Bank comprises complex notes across multiple domains, 
+        To address this, we introduce NOTES-BANK, an evaluation benchmark for Neural Transcription and Search in
+         note-based question answering. NOTES-BANK comprises complex notes across multiple domains, 
          requiring models to process unstructured and multimodal content. The benchmark defines two tasks: 
          (1) Evidence-Based VQA, where models retrieve localized answers with bounding-box evidence, and 
          (2) Open-Domain VQA, where models classify the domain before retrieving relevant documents and answers. 
          Unlike classical Document VQA datasets relying on optical character recognition (OCR) and structured data,
-          NoTeS-Bank demands vision-language fusion, retrieval, and multimodal reasoning.
+          NOTES-BANK demands vision-language fusion, retrieval, and multimodal reasoning.
           We benchmark state-of-the-art Vision-Language Models (VLMs) and retrieval frameworks, 
           exposing structured transcription and reasoning limitations. 
-          NoTeS-Bank provides a rigorous evaluation with ANLS*, MRR, Recall@K, and IoU,
+          NOTES-BANK provides a rigorous evaluation with ANLS*, MRR, Recall@K, and IoU,
            establishing a new standard for visual document understanding and reasoning.
         </p>
       </tr>   
 </tbody></table>
 
-<table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
+<table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;" class="publication-table"><tbody>
   <tr>
     <td style="padding:5px;width:25%;vertical-align:middle">
       <div class="one">
-        <div class="two" id='isbi_prompt'><img src='assets/isbi_prompt.png' width="200" style="box-shadow: rgb(136, 136, 136) 3px 3px 6px;"></div>
-        <img src='assets/isbi_prompt.png' width="200">          
+        <div class="two" id='isbi_prompt'></div>
+        <img src='assets/thumbs/isbi_prompt.webp' width='220' height='132' alt='' loading='lazy' decoding='async'>          
     </td>
     <td style="padding:20px;width:75%;vertical-align:middle">
       <a href="https://arxiv.org/abs/2601.16383" target="_blank">
@@ -432,13 +413,13 @@
         </papertitle>
       </a>
       <br><br><strong>Soumitri Chattopadhyay</strong>, Basar Demir, Marc Niethammer<br>
-       <conf><em>IEEE International Symposium on Biomedical Imaging ( <b>ISBI</b> ), 2026</em></conf> <font color="red"><strong>(Oral presentation)</strong></font>
+       <conf><em><b>ISBI 2026</b></em></conf> <font color="red"><strong>(Oral presentation)</strong></font>
       <br><br>
-      <!-- <br><br> -->
+      
       <a href="https://arxiv.org/pdf/2601.16383" target="_blank">arXiv</a>
       /
       <a href="https://github.com/ucsdbiag/Prompt-Robustness-MedSegFMs" target="_blank">Code</a>
-      <!-- <a href="https://soumitri2001.github.io/GCPL" target="_blank">Project Page</a> -->
+      
       <p></p>
       <p>
         While 3D foundational models have shown promise for promptable segmentation of medical volumes, their robustness to imprecise prompts remains under-explored. 
@@ -449,7 +430,6 @@
       </tr>   
 </tbody></table>
 
-
 <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
   <tr>
   <td style="padding:10px;width:100%;vertical-align:middle">
@@ -458,12 +438,12 @@
   </tr>
 </tbody></table>
 
-<table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
+<table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;" class="publication-table"><tbody>
   <tr>
     <td style="padding:5px;width:25%;vertical-align:middle">
       <div class="one">
-        <div class="two" id='unicorn'><img src='assets/unicorn.png' width="220" style="box-shadow: rgb(136, 136, 136) 3px 3px 6px;"></div>
-        <img src='assets/unicorn.png' width="220">          
+        <div class="two" id='unicorn'></div>
+        <img src='assets/thumbs/unicorn.webp' width='220' height='132' alt='' loading='lazy' decoding='async'>          
     </td>
     <td style="padding:20px;width:75%;vertical-align:middle">
       <a href="https://openaccess.thecvf.com/content/WACV2026/html/Mandal_UniCoRN_Latent_Diffusion-based_Unified_Controllable_Image_Restoration_Network_across_Multiple_WACV_2026_paper.html" target="_blank">
@@ -472,7 +452,7 @@
         </papertitle>
       </a>
       <br><br>Debabrata Mandal, <strong>Soumitri Chattopadhyay</strong>, Guansen Tong, Praneeth Chakravarthula<br>
-      <conf><em>IEEE/CVF Winter Conference on Applications of Computer Vision  ( <b>WACV</b> ), 2026</em></conf> <font color="red"><strong>(Oral presentation)</strong></font>
+      <conf><em><b>WACV 2026</b></em></conf> <font color="red"><strong>(Oral presentation)</strong></font>
       <br><br>
       <a href="https://arxiv.org/pdf/2503.15868" target="_blank">arXiv</a>
       /
@@ -501,14 +481,12 @@
   </tr>
 </tbody></table>
 
-<!--  -->
-
-<table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
+<table class="publication-table highlight" style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
   <tr>
     <td style="padding:5px;width:25%;vertical-align:middle">
       <div class="one">
-        <div class="two" id='bmvc24'><img src='assets/bmvc24.png' width="220" style="box-shadow: rgb(136, 136, 136) 3px 3px 6px;"></div>
-        <img src='assets/bmvc24.png' width="220">          
+        <div class="two" id='bmvc24'></div>
+        <img src='assets/thumbs/bmvc24.webp' width='220' height='132' alt='' loading='lazy' decoding='async'>          
     </td>
     <td style="padding:20px;width:75%;vertical-align:middle">
       <a href="http://arxiv.org/abs/2409.01835" target="_blank">
@@ -516,7 +494,7 @@
         </papertitle>
       </a>
       <br><br><strong>Soumitri Chattopadhyay</strong>, Sanket Biswas, Emanuele Vivoli, Josep Lladós<br>
-      <conf><em>British Machine Vision Conference ( <b>BMVC</b> ), 2024</em></conf> <font color="red"><strong>(Oral presentation)</strong></font>
+      <conf><em><b>BMVC 2024</b></em></conf> <font color="red"><strong>(Oral presentation)</strong></font>
       <br><br>
       <a href="http://arxiv.org/pdf/2409.01835.pdf" target="_blank">arXiv</a>
       /
@@ -529,8 +507,6 @@
       </tr>   
 </tbody></table>
 
-<!--  -->
-
 <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
   <tr>
   <td style="padding:10px;width:100%;vertical-align:middle">
@@ -539,14 +515,12 @@
   </tr>
 </tbody></table>
 
-<!--  -->
-
-<table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
+<table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;" class="publication-table"><tbody>
   <tr>
     <td style="padding:5px;width:25%;vertical-align:middle">
       <div class="one">
-        <div class="two" id='bmvc23'><img src='assets/bmvc23.png' width="220" style="box-shadow: rgb(136, 136, 136) 3px 3px 6px;"></div>
-        <img src='assets/bmvc23.png' width="220">          
+        <div class="two" id='bmvc23'></div>
+        <img src='assets/thumbs/bmvc23.webp' width='220' height='132' alt='' loading='lazy' decoding='async'>          
     </td>
     <td style="padding:20px;width:75%;vertical-align:middle">
       <a href="https://proceedings.bmvc2023.org/337/" target="_blank">
@@ -554,7 +528,7 @@
         </papertitle>
       </a>
       <br><br>Himanshu Thakur*, <strong>Soumitri Chattopadhyay</strong>*<br>
-      <conf><em>British Machine Vision Conference ( <b>BMVC</b> ), 2023</em></conf>
+      <conf><em><b>BMVC 2023</b></em></conf>
       <br><br>
       <a href="https://arxiv.org/abs/2309.08743" target="_blank">arXiv</a>
       /
@@ -567,14 +541,12 @@
   </tr>   
 </tbody></table>
 
-<!--  -->
-
-<table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
+<table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;" class="publication-table"><tbody>
   <tr>
     <td style="padding:5px;width:25%;vertical-align:middle">
       <div class="one">
-        <div class="two" id='icip23'><img src='assets/icip23.png' width="220" style="box-shadow: rgb(136, 136, 136) 3px 3px 6px;"></div>
-        <img src='assets/icip23.png' width="220">          
+        <div class="two" id='icip23'></div>
+        <img src='assets/thumbs/icip23.webp' width='220' height='132' alt='' loading='lazy' decoding='async'>          
     </td>
     <td style="padding:20px;width:75%;vertical-align:middle">
       <a href="https://ieeexplore.ieee.org/document/10222058" target="_blank">
@@ -582,7 +554,7 @@
         </papertitle>
       </a>
       <br><br><strong>Soumitri Chattopadhyay</strong>, Soham Ganguly*, Sreejit Chaudhury*, Sayan Nag*, Samiran Chattopadhyay<br>
-      <conf><em>IEEE International Conference on Image Processing ( <b>ICIP</b> ), 2023</em></conf>
+      <conf><em><b>ICIP 2023</b></em></conf>
       <br><br>
       <a href="https://arxiv.org/pdf/2303.02245.pdf" target="_blank">arXiv</a>
       /
@@ -595,14 +567,12 @@
   </tr>   
 </tbody></table>     
 
-<!--  -->
-
-<table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
+<table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;" class="publication-table"><tbody>
   <tr>
     <td style="padding:5px;width:25%;vertical-align:middle">
       <div class="one">
-        <div class="two" id='speech23'><img src='assets/interspeech23.png' width="220" style="box-shadow: rgb(136, 136, 136) 3px 3px 6px;"></div>
-        <img src='assets/interspeech23.png' width="220">          
+        <div class="two" id='speech23'></div>
+        <img src='assets/thumbs/interspeech23.webp' width='220' height='132' alt='' loading='lazy' decoding='async'>          
     </td>
     <td style="padding:20px;width:75%;vertical-align:middle">
       <a href="https://www.isca-archive.org/interspeech_2023/deb23_interspeech.pdf" target="_blank">
@@ -615,22 +585,19 @@
       <a href="https://arxiv.org/pdf/2306.02680.pdf" target="_blank">arXiv</a>
       /
       <a href="https://soumitri2001.github.io/BeAts" target="_blank">Project Page</a>
-      <!-- / -->
-      <!-- <a href="https://arxiv.org/abs/2306.02680" target="_blank">Slides</a> -->
+
       <p></p>
       <p>
         Spoken languages often utilise intonation, rhythm, intensity, and structure, to communicate intention, which can be interpreted differently depending on the rhythm of speech of their utterance. These speech acts provide the foundation of communication and are unique in expression to the language. Recent advancements in attention-based models, demonstrating their ability to learn powerful representations from multilingual datasets, have performed well in speech tasks and are ideal to model specific tasks in low resource languages. Here, we develop a novel multimodal approach combining two models, wav2vec2.0 for audio and MarianMT for text translation, by using multimodal attention fusion to predict speech acts in our prepared Bengali speech corpus. We also show that our model BeAts (Bengali speech acts recognition using Multimodal Attention Fusion) significantly outperforms both the unimodal baseline using only speech data and a simpler bimodal fusion using both speech and text data.  </tr>   
-  <!-- <a href="https://sites.google.com/view/ecv23" target="_blank">ECV Workshop</a></b> -->
+  
 </tbody></table>
 
-<!--  -->
-
-<table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
+<table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;" class="publication-table"><tbody>
   <tr>
     <td style="padding:5px;width:25%;vertical-align:middle">
       <div class="one">
-        <div class="two" id='cvprW23'><img src='assets/cvprW23.png' width="220" style="box-shadow: rgb(136, 136, 136) 3px 3px 6px;"></div>
-        <img src='assets/cvprW23.png' width="220">          
+        <div class="two" id='cvprW23'></div>
+        <img src='assets/thumbs/cvprW23.webp' width='220' height='132' alt='' loading='lazy' decoding='async'>          
     </td>
     <td style="padding:20px;width:75%;vertical-align:middle">
       <a href="https://openaccess.thecvf.com/content/CVPR2023W/ECV/html/Bhattacharyya_DeCAtt_Efficient_Vision_Transformers_With_Decorrelated_Attention_Heads_CVPRW_2023_paper.html" target="_blank">
@@ -638,7 +605,7 @@
         </papertitle>
       </a>
       <br><br>Mayukh Bhattacharyya*, <strong>Soumitri Chattopadhyay</strong>*, Sayan Nag*<br>
-      <conf><em><b>Efficient Deep Learning for Computer Vision</b> Workshop @ <b>CVPR</b> 2023</em></conf> <font color="red"><strong>(Oral presentation)</strong></font>
+      <conf><em><b>ECV Workshop @ CVPR 2023</b></em></conf> <font color="red"><strong>(Oral presentation)</strong></font>
       <br><br>
       <a href="https://openaccess.thecvf.com/content/CVPR2023W/ECV/papers/Bhattacharyya_DeCAtt_Efficient_Vision_Transformers_With_Decorrelated_Attention_Heads_CVPRW_2023_paper.pdf" target="_blank">Paper</a>
       /
@@ -649,17 +616,15 @@
       <p>
         The advent of Vision Transformers (ViT) has led to significant performance gains across various computer vision tasks over the last few years, surpassing the de facto standard CNN architectures. However, most of the prominent variations of Vision Transformers are resource-intensive architectures with huge parameter sizes. They are known to be data-hungry and overfit quickly on comparatively smaller datasets. Consequently, this holds back their widespread usage across low-resource settings, which brings forth the need to develop resource-efficient vision transformers. To this end, we introduce a regularization loss that prioritizes efficient utilization of model parameters by decorrelating the heads of a multi-headed attention block in a vision transformer. This forces the heads to learn distinct features rather than focus on the same ones. Using this loss provides a consistent performance improvement over a wide range of varying scenarios of models and datasets as we show in our experiments, which proves its superior effectiveness. </p></td>
   </tr>   
-  <!-- <a href="https://sites.google.com/view/ecv23" target="_blank">ECV Workshop</a></b> -->
+  
 </tbody></table> 
 
-<!--  -->
-
-<table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
+<table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;" class="publication-table"><tbody>
   <tr>
     <td style="padding:5px;width:25%;vertical-align:middle">
       <div class="one">
-        <div class="two" id='cvpr23'><img src='assets/cvpr23.png' width="220" style="box-shadow: rgb(136, 136, 136) 3px 3px 6px;"></div>
-        <img src='assets/cvpr23.png' width="220">          
+        <div class="two" id='cvpr23'></div>
+        <img src='assets/thumbs/cvpr23.webp' width='220' height='132' alt='' loading='lazy' decoding='async'>          
     </td>
     <td style="padding:20px;width:75%;vertical-align:middle">
       <a href="https://openaccess.thecvf.com/content/CVPR2023/html/Sain_Exploiting_Unlabelled_Photos_for_Stronger_Fine-Grained_SBIR_CVPR_2023_paper.html" target="_blank">
@@ -667,7 +632,7 @@
         </papertitle>
       </a>
       <br><br>Aneeshan Sain, A. K. Bhunia, Subhadeep Koley, P. N. Chowdhury, <strong>Soumitri Chattopadhyay</strong>, Tao Xiang, Yi-Zhe Song<br>
-      <conf><em>IEEE/CVF Conference on Computer Vision and Pattern Recognition ( <b>CVPR</b> ), 2023</em></conf>
+      <conf><em><b>CVPR 2023</b></em></conf>
       <br><br>
       <a href="https://arxiv.org/abs/2303.13779" target="_blank">arXiv</a>
       /
@@ -680,40 +645,12 @@
   </tr>   
 </tbody></table> 
 
-<!--  -->
-
-<!-- <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
+<table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;" class="publication-table"><tbody>
   <tr>
     <td style="padding:5px;width:25%;vertical-align:middle">
       <div class="one">
-        <div class="two" id='fedssl'><img src='assets/fedssl.png' width="220" style="box-shadow: rgb(136, 136, 136) 3px 3px 6px;"></div>
-        <img src='assets/fedssl.png' width="220">          
-    </td>
-    <td style="padding:20px;width:75%;vertical-align:middle">
-      <a href="https://arxiv.org/abs/2303.05556" target="_blank">
-        <papertitle>An Evaluation of Non-Contrastive Self-Supervised Learning for Federated Medical Image Analysis
-        </papertitle>
-      </a>
-      <br><br><strong>Soumitri Chattopadhyay</strong>*, Soham Ganguly*, Sreejit Chaudhury*, Sayan Nag*, Samiran Chattopadhyay<br>
-      <conf><em>arXiv, 2023</em></conf> 
-      <br><br>
-      <a href="https://arxiv.org/pdf/2303.05556.pdf" target="_blank">Preprint</a>
-      <!-- /
-      <a href="#">Code</a> -->
-      <!-- <p></p> -->
-      <!-- <p> -->
-        <!-- Privacy and annotation bottlenecks are two major issues that profoundly affect the practicality of machine learning-based medical image analysis. Although significant progress has been made in these areas, these issues are not yet fully resolved. In this paper, we seek to tackle these concerns head-on and systematically explore the applicability of non-contrastive self-supervised learning (SSL) algorithms under federated learning (FL) simulations for medical image analysis. We conduct thorough experimentation of recently proposed state-of-the-art non-contrastive frameworks under standard FL setups. With the SoTA Contrastive Learning algorithm, SimCLR as our comparative baseline, we benchmark the performances of our 4 chosen non-contrastive algorithms under non-i.i.d. data conditions and with a varying number of clients. We present a holistic evaluation of these techniques on 6 standardized medical imaging datasets. We further analyse different trends inferred from the findings of our research, with the aim to find directions for further research based on ours. To the best of our knowledge, ours is the first to perform such a thorough analysis of federated self-supervised learning for medical imaging. </td> -->
-  <!-- </tr>    -->
-<!-- </tbody></table>   -->
-
-<!--  -->
-
-<table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
-  <tr>
-    <td style="padding:5px;width:25%;vertical-align:middle">
-      <div class="one">
-        <div class="two" id='icassp23'><img src='assets/icassp23.png' width="220" style="box-shadow: rgb(136, 136, 136) 3px 3px 6px;"></div>
-        <img src='assets/icassp23.png' width="220">          
+        <div class="two" id='icassp23'></div>
+        <img src='assets/thumbs/icassp23.webp' width='220' height='132' alt='' loading='lazy' decoding='async'>          
     </td>
     <td style="padding:20px;width:75%;vertical-align:middle">
       <a href="https://ieeexplore.ieee.org/abstract/document/10094869" target="_blank">
@@ -721,7 +658,7 @@
         </papertitle>
       </a>
       <br><br>Hritam Basak, <strong>Soumitri Chattopadhyay</strong>*, Rohit Kundu*, Sayan Nag*, Rammohan Mallipeddi<br>
-      <conf><em>IEEE Intl. Conf. on Acoustics, Speech and Signal Processing ( <b>ICASSP</b> ), 2023</em></conf>
+      <conf><em><b>ICASSP 2023</b></em></conf>
       <br><br>
       <a href="https://arxiv.org/pdf/2210.15075.pdf" target="_blank">arXiv</a>
       /
@@ -734,8 +671,6 @@
   </tr>   
 </tbody></table>    
 
-<!--  -->
-
 <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
   <tr>
   <td style="padding:10px;width:100%;vertical-align:middle">
@@ -744,14 +679,12 @@
   </tr>
 </tbody></table>
 
-<!--  -->
-
-      <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
+      <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;" class="publication-table"><tbody>
         <tr>
           <td style="padding:5px;width:25%;vertical-align:middle">
             <div class="one">
-              <div class="two" id='icip22'><img src='assets/icip22.png' width="220" style="box-shadow: rgb(136, 136, 136) 3px 3px 6px;"></div>
-              <img src='assets/icip22.png' width="220">          
+              <div class="two" id='icip22'></div>
+              <img src='assets/thumbs/icip22.webp' width='220' height='132' alt='' loading='lazy' decoding='async'>          
           </td>
           <td style="padding:20px;width:75%;vertical-align:middle">
             <a href="https://ieeexplore.ieee.org/document/9897562" target="_blank">
@@ -759,13 +692,11 @@
               </papertitle>
             </a>
             <br><br>Siladittya Manna, <strong>Soumitri Chattopadhyay</strong>, Saumik Bhattacharya, Umapada Pal<br>
-            <conf><em>IEEE International Conference on Image Processing ( <b>ICIP</b> ), 2022</em></conf> <font color="red"><strong>(Oral presentation)</strong></font>
+            <conf><em><b>ICIP 2022</b></em></conf> <font color="red"><strong>(Oral presentation)</strong></font>
             <br><br>
             <a href="https://arxiv.org/abs/2202.13078" target="_blank">arXiv</a>
             /
             <a href="https://github.com/soumitri2001/SWIS-Self-Supervised-Learning-for-Offline-Signature-Verification" target="_blank">Code</a>
-            /
-            <a href="assets/SWIS_PPT.pdf" target="_blank">Slides</a>
             <p></p>
             <p>
               Writer independent offline signature verification is one of the most challenging tasks in pattern recognition as there is often a scarcity of training data. To handle such data scarcity problem, in this paper, we propose a novel self-supervised learning (SSL) framework for writer independent offline signature verification. To our knowledge, this is the first attempt to utilize self-supervised setting for the signature verification task. The objective of self-supervised representation learning from the signature images is achieved by minimizing the cross-covariance between two random variables belonging to different feature directions and ensuring a positive cross-covariance between the random variables denoting the same feature direction. This ensures that the features are decorrelated linearly and the redundant information is discarded. Through experimental results on different data sets, we obtained encouraging results.              </p>
@@ -773,14 +704,12 @@
         </tr>   
       </tbody></table>
 
-<!--  -->
-
-      <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
+      <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;" class="publication-table"><tbody>
         <tr>
           <td style="padding:5px;width:25%;vertical-align:middle">
             <div class="one">
-              <div class="two" id='icpr22'><img src='assets/icpr22.png' width="220" style="box-shadow: rgb(136, 136, 136) 3px 3px 6px;"></div>
-              <img src='assets/icpr22.png' width="220">          
+              <div class="two" id='icpr22'></div>
+              <img src='assets/thumbs/icpr22.webp' width='220' height='132' alt='' loading='lazy' decoding='async'>          
           </td>
           <td style="padding:20px;width:75%;vertical-align:middle">
             <a href="https://ieeexplore.ieee.org/document/9956442" target="_blank">
@@ -788,7 +717,7 @@
               </papertitle>
             </a>
             <br><br><strong>Soumitri Chattopadhyay</strong>, Siladittya Manna, Saumik Bhattacharya, Umapada Pal<br>
-            <conf><em>International Conference on Pattern Recognition ( <b>ICPR</b> ), 2022</em></conf>
+            <conf><em><b>ICPR 2022</b></em></conf>
             <br><br>
             <a href="https://arxiv.org/abs/2201.10138" target="_blank">arXiv</a>
             /
@@ -801,114 +730,20 @@
         </tr>   
       </tbody></table>
 
-<!--  -->
-
-      <!-- <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
-        <tr>
-          <td style="padding:5px;width:25%;vertical-align:middle">
-            <div class="one">
-              <div class="two" id='misp22'><img src='assets/misp22.png' width="220" style="box-shadow: rgb(136, 136, 136) 3px 3px 6px;"></div>
-              <img src='assets/misp22.png' width="220">          
-          </td>
-          <td style="padding:20px;width:75%;vertical-align:middle">
-            <a href="https://link.springer.com/chapter/10.1007/978-981-99-0047-3_41" target="_blank">
-              <papertitle>Supervision meets Self-Supervision: A Deep Multitask Network for Colorectal Cancer Histopathological Analysis
-              </papertitle>
-            </a>
-            <br><br>Aritra Marik, <strong>Soumitri Chattopadhyay</strong>, Pawan Kumar Singh<br>
-            <conf><em>Intl. Conf. on Machine Intelligence and Signal Processing ( <b>MISP</b> ), 2022</em></conf>
-            <br><font color="red"><strong>(Best Paper Award)</strong></font>
-            <br><br>
-            <a href="assets/DMTNet_MISP22.pdf" target="_blank">PDF</a>
-            /
-            <a href="https://github.com/soumitri2001/DMTNet-CRCH" target="_blank">Code</a>
-            /
-            <a href="assets/DMTNet_PPT.pdf" target="_blank">Slides</a>
-            <p></p>
-            <p>
-              Colorectal cancer is one of the most common types of cancer worldwide and the leading cause of death due to cancer. As such, an early detection and diagnosis is of paramount importance, which is however, limited due to insufficient medical practitioners available for large-scale histopathological screening. This demands for a reliable computer-aided framework that can automatically analyse histopathological slide images and assist pathologists in quick decision-making. To this end, we propose a novel deep learning framework that combines supervised learning with self-supervision for robust learning of histopathological features from colorectal tissue images. Specifically, our framework comprises a multitask training pipeline using deep metric learning that learns the embedding space using triplet loss, which is augmented using a self-supervised image reconstruction module that enhances learning of pixel-level texture features. The downstream classification is done by extracting features using the pre-trained encoder and feeding them into a support vector machine classifier. We perform qualitative and quantitative analysis on a publicly available colorectal cancer histopathology dataset, as well as compare the proposed framework against some state-of-the-art works, where the model is found to outperform several existing works in literature.        </p>  </td>
-        </tr>   
-      </tbody></table> -->
-      
-<!--  -->
-
-      <!-- <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
-        <tr>
-          <td style="padding:5px;width:25%;vertical-align:middle">
-            <div class="one">
-              <div class="two" id='mtap'><img src='assets/mtap.png' width="220" style="box-shadow: rgb(136, 136, 136) 3px 3px 6px;"></div>
-              <img src='assets/mtap.png' width="220">          
-          </td>
-          <td style="padding:20px;width:75%;vertical-align:middle">
-            <a href="https://link.springer.com/article/10.1007/s11042-022-14052-y" target="_blank">
-              <papertitle>A Hybrid Deep Feature Selection Framework for Emotion Recognition from Human Speeches
-              </papertitle>
-            </a>
-            <br><br>Aritra Marik, <strong>Soumitri Chattopadhyay</strong>, Pawan Kumar Singh<br>
-            <conf><em>Multimedia Tools and Applications, Springer, 2022</em></conf> (<b>IF: 2.577</b>)
-            <br><br>
-            <a href="https://link.springer.com/article/10.1007/s11042-022-14052-y" target="_blank">Paper</a>
-            /
-            <a href="https://github.com/soumitri2001/Wrapper-Filter-Speech-Emotion-Recognition" target="_blank">Code</a>
-            <p></p>
-            <p>
-              Speech Emotion Recognition (SER) is an active area of signal processing research that aims at identifying emotional states from audio speech signals. Applications of SER range from psychological diagnosis to human-computer interaction and as such, a robust framework is needed for accurate classification. To this end, we propose a two-stage hybrid deep feature selection (HDFS) framework that combines deep learning with automated feature engineering for emotion recognition from human speeches, which shines both in terms of accuracy and computational efficiency. Our pipeline extracts self-learned features using a customized Wide-ResNet-50-2 deep learning model from mel-spectrograms of raw audio signals, whose dimensionality is reduced using a hybrid deep feature selection algorithm that comprises a fuzzy entropy and similarity-based feature ranking method, followed by Whale optimization algorithm, which is a popular meta-heuristic optimization algorithm in literature. A k-nearest neighbor classifier is used to classify the optimized feature subset into the respective emotion classes. The proposed pipeline is evaluated on three publicly available SER datasets using a 5-fold cross-validation scheme, where it is found to outperform several state-of-the-art existing works in literature by significant margins, thus justifying the superiority and reliability of the proposed research. </p></td>
-            </tr>   
-      </tbody></table> -->
-
-<!--  -->
-
-<!-- <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
-  <tr>
-  <td style="padding:10px;width:100%;vertical-align:middle">
-    <heading><b>2021</b></heading>
-    </td>
-  </tr>
-</tbody></table> -->
-
-<!--  -->
-
-
-      <!-- <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
-        <tr>
-          <td style="padding:5px;width:25%;vertical-align:middle">
-            <div class="one">
-              <div class="two" id='int2'><img src='assets/int2.png' width="220" style="box-shadow: rgb(136, 136, 136) 3px 3px 6px;"></div>
-              <img src='assets/int2.png' width="220">          
-          </td>
-          <td style="padding:20px;width:75%;vertical-align:middle">
-            <a href="https://dx.doi.org/10.1002/int.22703" target="_blank">
-              <papertitle>Pneumonia Detection from Lung X-ray Images using Local Search Aided Sine Cosine Algorithm based Deep Feature Selection Method
-              </papertitle>
-            </a>
-            <br><br><strong>Soumitri Chattopadhyay</strong>, Rohit Kundu, Pawan Kumar Singh, Seyedali Mirjalili, Ram Sarkar<br>
-            <conf><em>International Journal of Intelligent Systems, Wiley, 2021</em></conf> (<b>IF: 8.993</b>)
-            <br><br>
-            <a href="https://dx.doi.org/10.1002/int.22703" target="_blank">Paper</a>
-            /
-            <a href="https://github.com/soumitri2001/Pneumonia-Detection-Local-Search-aided-SCA" target="_blank">Code</a>
-            <p></p>
-            <p>
-              Pneumonia is a major cause of death among children below the age of 5 years, globally. It is especially prevalent in developing and underdeveloped nations where the risk factors for the disease such as unhygienic living conditions, high levels of pollution and overcrowding are higher. Radiological examination (usually X-ray scans) is conducted to detect pneumonia, yet it is prone to subjective variability and can lead to disagreements among different radiologists. To detect traces of pneumonia from X-ray images, a more robust method is therefore required, which can be achieved by using a computer-aided diagnosis (CAD) system. In this study, we develop a two-stage framework, using the combination of deep learning and optimization algorithms, which is both accurate and time-efficient. In its first stage, the proposed framework extracts feature using a customized deep learning model called DenseNet-201 following the concept of transfer learning to cope with the scanty available data. In the second stage, we then reduce the feature dimension using an improved sine cosine algorithm equipped with adaptive beta hill climbing-based local search algorithm. The optimized feature subset is utilized for the classification of “Pneumonia” and “Normal” X-ray images using a support vector machines classifier. Upon an evaluation on a publicly available data set, the proposed method demonstrates the highest accuracy of 98.36% and sensitivity of 98.79% with a feature reduction of 85.55% (74 features selected out of 512), using a five-fold cross-validation scheme. Extensive additional experiments on continuous benchmark functions as well as the CEC-2017 test suite further showcase the superiority and suitability of our proposed approach in application to real-valued optimization problems.      </p>    </td>
-        </tr>   
-      </tbody></table> -->
-
-<!--  -->
-
-
 <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
   <tr>
   <td style="padding:5px;width:100%;vertical-align:middle">
-    <div style="border-bottom: 1px solid #aaaaaa;"><heading>Academic Services</heading></div>
-    <ul id="services">
+    <div style="border-bottom: 1px solid #aaaaaa;"><heading id="services">Academic Services</heading></div>
+    <ul>
       <li style="padding:4px"><b>Conference Reviewing:</b></li>
-      - BMVC 2026, NeurIPS 2026, CVPR 2026, CVPR 2025, ICCV 2025, ACM MM 2025, WACV 2026<br>
-      - MICCAI 2026, MICCAI 2025, ISBI 2026<br>
+      - BMVC 2026, NeurIPS 2026, CVPR 2026, CVPR 2025, ICCV 2025, ACM MM 2026, ACM MM 2025, WACV 2027, WACV 2026<br>
+      - MIDL 2027, MICCAI 2026, MICCAI 2025, ISBI 2026<br>
       - CVPR Workshops: ECV @ CVPR'23,'24; T4V @ CVPR'24<br>
       - ICCV Workshops: WiCV @ ICCV'23<br>
       - ICPR 2022, 2024<br>
       <br>
       <li style="padding:4px"><b>Journal Reviewing:</b></li>
+      - Medical Image Analysis, Elsevier ('26-Present)<br>
       - IEEE Access ('23-Present)<br>
       - Cluster Computing ('24-Present)<br>
       - Engineering Applications of Artificial Intelligene, Elsevier ('23-Present)<br>
@@ -920,16 +755,93 @@
   </td>
 </tr></tbody></table>
 
-
-<!--  -->
-
       <table width="100%" border="0" cellspacing="0" cellpadding="20">
         <div style="border-bottom: 1px solid #aaaaaa;"></div>
         <tr>
           <td class="customfsize" align="center">
-            © Soumitri Chattopadhyay <b>|</b> Last updated: <b>June 2026</b> <b>|</b> Thanks to <a class="customfsize" href="https://jonbarron.info/" target="_blank">Jon Barron</a> for sharing this awesome template!</i>
+            © Soumitri Chattopadhyay <b>|</b> Last updated: <b>December 2026</b> <b>|</b> Thanks to <a class="customfsize" href="https://jonbarron.info/" target="_blank">Jon Barron</a> for sharing this awesome template!</i>
           </td>
         </tr>
       </table>
+<script>
+(function () {
+  document.querySelectorAll("table").forEach(function (table) {
+    var title = null;
+    table.querySelectorAll("papertitle").forEach(function (node) {
+      if (!title && node.closest("table") === table) title = node;
+    });
+    if (!title) return;
+    table.classList.add("publication-table");
+    var cell = title.closest("td");
+    if (!cell) return;
+    var abstracts = [];
+    cell.querySelectorAll("p").forEach(function (paragraph) {
+      if (paragraph.closest("table") !== table) return;
+      if (paragraph.textContent.replace(/\s+/g, " ").trim().length > 160) abstracts.push(paragraph);
+    });
+    if (!abstracts.length) return;
+
+    var box = document.createElement("div");
+    box.className = "paper-abstract";
+    box.hidden = true;
+    var insertAt = abstracts[0];
+    var previous = insertAt.previousElementSibling;
+    if (previous && previous.tagName === "P" && !previous.textContent.trim()) insertAt = previous;
+    insertAt.parentNode.insertBefore(box, insertAt);
+    abstracts.forEach(function (paragraph) { box.appendChild(paragraph); });
+
+    var button = document.createElement("button");
+    button.type = "button";
+    button.className = "abstract-toggle";
+    button.textContent = "Abstract";
+    button.setAttribute("aria-expanded", "false");
+    var resource = null;
+    var anchors = cell.querySelectorAll("a");
+    for (var i = 0; i < anchors.length; i++) {
+      var anchor = anchors[i];
+      if (anchor.closest("table") !== table) continue;
+      if (anchor.querySelector("papertitle")) continue;
+      if (box.contains(anchor)) continue;
+      resource = anchor;
+      break;
+    }
+    if (resource) {
+      resource.parentNode.insertBefore(button, resource);
+      resource.parentNode.insertBefore(document.createTextNode(" / "), resource);
+    } else {
+      box.parentNode.insertBefore(button, box);
+    }
+    button.addEventListener("click", function () {
+      var open = box.hidden;
+      box.hidden = !open;
+      button.setAttribute("aria-expanded", open ? "true" : "false");
+      button.textContent = open ? "Hide abstract" : "Abstract";
+    });
+  });
+
+  var themeButton = document.querySelector(".theme-toggle");
+  if (themeButton) {
+    var themeQuery = window.matchMedia("(prefers-color-scheme: dark)");
+    function effectiveTheme() {
+      var chosen = document.documentElement.getAttribute("data-theme");
+      if (chosen === "dark" || chosen === "light") return chosen;
+      return themeQuery.matches ? "dark" : "light";
+    }
+    function paintThemeButton() {
+      var dark = effectiveTheme() === "dark";
+      themeButton.setAttribute("aria-pressed", dark ? "true" : "false");
+      themeButton.setAttribute("aria-label", dark ? "Switch to light mode" : "Switch to dark mode");
+    }
+    themeButton.addEventListener("click", function () {
+      var next = effectiveTheme() === "dark" ? "light" : "dark";
+      document.documentElement.setAttribute("data-theme", next);
+      try { localStorage.setItem("theme", next); } catch (error) {}
+      paintThemeButton();
+    });
+    if (themeQuery.addEventListener) themeQuery.addEventListener("change", paintThemeButton);
+    paintThemeButton();
+  }
+})();
+</script>
 </body>
 </html>
