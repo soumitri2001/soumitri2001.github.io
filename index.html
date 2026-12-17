@@ -48,7 +48,7 @@
               <p>
                 I am a 4th year Ph.D. student at <b>UC San Diego</b>, Dept. of <b>Computer Science and Engineering</b>.
                 I am a part of the <strong><a href="https://cseweb.ucsd.edu/~mniethammer/people/">Biomedical Image Analysis Group</a></strong>, advised by <strong><a href="https://scholar.google.com/citations?user=KqtBi6MAAAAJ">Prof. Marc Niethammer</a></strong>. 
-                Currently, I am working on quantitative 3D/4D information extraction from medical images for patient-specific digital twin modelling. Previously, I worked on multimodal segmentation and biomarker extraction from heterogeneous medical images.</p>
+                Currently, I am working on quantitative 3D/4D information extraction from medical images for patient-specific digital twin modeling. Previously, I worked on multimodal segmentation and biomarker extraction from heterogeneous medical images.</p>
                 
                 <p>
                 I transferred to <b>UCSD</b> from <b>UNC Chapel Hill</b> in Fall '25, where I was a CS PhD student previously. In Summer of '24, 
@@ -152,12 +152,71 @@
         </tr>
       </tbody></table>
 
+<table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;" class="publication-table highlight"><tbody>
+  <tr>
+    <td style="padding:5px;width:25%;vertical-align:middle">
+      <div class="one">
+        <div class="two" id='medsegqc'></div>
+        <img src='assets/thumbs/medsegqc-card.webp' width='220' height='160' alt='' loading='lazy' decoding='async'>          
+    </td>
+    <td style="padding:20px;width:75%;vertical-align:middle">
+      <a href="#" target="_blank">
+        <papertitle>
+          MedSegQC: A Data-driven Approach for Quality Control of 3D Medical Image Segmentation
+        </papertitle>
+      </a>
+      <br><br><strong>Soumitri Chattopadhyay</strong>, Basar Demir, Yinzhu Jin, Marc Niethammer
+      <br><br>
+      <a href="#" target="_blank">Code</a>
+      <p></p>
+      <p>
+        Medical image segmentation is essential for clinical and research applications, 
+        including radiation therapy planning and morphometric analysis. Despite deep learning advances, 
+        large-scale deployment requires quality control (QC) to ensure reliable measurements. 
+        Manual inspection remains the gold standard but is labor-intensive, necessitating automated QC. 
+        To this end, we introduce MedSegQC, a reference-free, data-driven framework for quality 
+        assessment of 3D abdominal and pelvic medical image segmentations. 
+        First, we build MedSegQCZoo, a large, diverse corpus of model-generated masks spanning 
+        architectures, training checkpoints, organs, and quality regimes, demonstrating the importance 
+        of diversity for accurate QC. We use these image-mask pairs to train a lightweight Dice 
+        regression network. Extensive experiments on in-domain and external datasets, including 
+        unseen anatomies and intensity patterns, show that MedSegQC outperforms prior QC approaches 
+        significantly, and yields well-calibrated predictions and robustness to domain shifts. 
+        Our work advances segmentation QC by presenting a generalizable paradigm and a unified 
+        benchmark for evaluation of future QC models.
+      </p>
+      </tr>   
+</tbody></table>
+
+<table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;" class="publication-table highlight"><tbody>
+  <tr>
+    <td style="padding:5px;width:25%;vertical-align:middle">
+      <div class="one">
+        <div class="two" id='handxr'></div>
+        <img src='assets/thumbs/handxr-full.webp' width='220' height='160' alt='' loading='lazy' decoding='async'>          
+    </td>
+    <td style="padding:20px;width:75%;vertical-align:middle">
+      <a href="#" target="_blank">
+        <papertitle>
+          Bone-Segmentation-Guided High-Resolution Adult Hand X-ray Synthesis
+        </papertitle>
+      </a>
+      <br><br>Yinzhu Jin, <strong>Soumitri Chattopadhyay</strong>, Basar Demir, Gabriela S. Pupin, Lucas Francisco, Saira Z. Sheikh, Yueh Z. Lee, Marc Niethammer
+      <br><br>
+      <a href="#" target="_blank">Code</a>
+      <p></p>
+      <p>
+        Public adult hand radiograph datasets rarely provide bone-level labels. Prior diffusion-based hand radiograph synthesis is limited to 256×256 resolution and exhibits visible errors in bone number and shape. We present a two-stage model for generating adult hand radiographs at 1024×1024 directly in pixel space. A flow-matching transformer first generates a label map of 27 bones conditioned on patient attributes. A second transformer synthesizes the radiograph from this map, producing an image with a corresponding per-bone segmentation. We train both stages on posteroanterior radiographs from the Osteoarthritis Initiative and an in-house dataset. Compared with a single-stage model using the same backbone, our model reduces the proportion of generated hands with missing or extra fingers from 9.5% to 0.6%. Bone-length and bone-angle distributions more closely match those of real hands, with similar patch-level realism. Dice overlap between the conditioning label maps and segmentations of the generated images averages 0.976.
+      </p>
+      </tr>   
+</tbody></table>
+
 <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;" class="publication-table"><tbody>
   <tr>
     <td style="padding:5px;width:25%;vertical-align:middle">
       <div class="one">
         <div class="two" id='drone'></div>
-        <img src='assets/thumbs/drone.webp' width='220' height='132' alt='' loading='lazy' decoding='async'>          
+        <img src='assets/thumbs/drone.webp' width='220' height='160' alt='' loading='lazy' decoding='async'>          
     </td>
     <td style="padding:20px;width:75%;vertical-align:middle">
       <a href="#" target="_blank">
@@ -190,7 +249,7 @@
     <td style="padding:5px;width:25%;vertical-align:middle">
       <div class="one">
         <div class="two" id='uniatlas'></div>
-        <img src='assets/thumbs/uniatlas.webp' width='220' height='132' alt='' loading='lazy' decoding='async'>          
+        <img src='assets/thumbs/uniatlas.webp' width='220' height='160' alt='' loading='lazy' decoding='async'>          
     </td>
     <td style="padding:20px;width:75%;vertical-align:middle">
       <a href="https://arxiv.org/abs/2612.01417" target="_blank">
@@ -224,7 +283,7 @@
     <td style="padding:5px;width:25%;vertical-align:middle">
       <div class="one">
         <div class="two" id='unscar'></div>
-        <img src='assets/thumbs/unscar.webp' width='220' height='132' alt='' loading='lazy' decoding='async'>          
+        <img src='assets/thumbs/unscar.webp' width='220' height='160' alt='' loading='lazy' decoding='async'>          
     </td>
     <td style="padding:20px;width:75%;vertical-align:middle">
       <a href="https://arxiv.org/abs/2603.07406" target="_blank">
@@ -270,7 +329,7 @@
     <td style="padding:5px;width:25%;vertical-align:middle">
       <div class="one">
         <div class="two" id='unimedmics'></div>
-        <img src='assets/thumbs/unimedmics.webp' width='220' height='132' alt='' loading='lazy' decoding='async'>          
+        <img src='assets/thumbs/unimedmics.webp' width='220' height='160' alt='' loading='lazy' decoding='async'>          
     </td>
     <td style="padding:20px;width:75%;vertical-align:middle">
       <a href="#" target="_blank">
@@ -307,7 +366,7 @@
     <td style="padding:5px;width:25%;vertical-align:middle">
       <div class="one">
         <div class="two" id='ummsegfm'></div>
-        <img src='assets/thumbs/miccai26.webp' width='220' height='132' alt='' loading='lazy' decoding='async'>          
+        <img src='assets/thumbs/miccai26.webp' width='220' height='160' alt='' loading='lazy' decoding='async'>          
     </td>
     <td style="padding:20px;width:75%;vertical-align:middle">
       <a href="https://link.springer.com/chapter/10.1007/978-3-032-38085-2_55" target="_blank">
@@ -338,7 +397,7 @@
     <td style="padding:5px;width:25%;vertical-align:middle">
       <div class="one">
         <div class="two" id='progression'></div>
-        <img src='assets/thumbs/progression.webp' width='220' height='132' alt='' loading='lazy' decoding='async'>          
+        <img src='assets/thumbs/progression.webp' width='220' height='160' alt='' loading='lazy' decoding='async'>          
     </td>
     <td style="padding:20px;width:75%;vertical-align:middle">
       <a href="https://openaccess.thecvf.com/content/CVPR2026W/CV4Clinic2026/papers/Demir_How_Useful_Are_Vision_Foundation_Model_Features_for_Out-of-the-Box_Disease_CVPRW_2026_paper.pdf" target="_blank">
@@ -370,7 +429,7 @@
     <td style="padding:5px;width:25%;vertical-align:middle">
       <div class="one">
         <div class="two" id='progression'></div>
-        <img src='assets/thumbs/ecml26.webp' width='220' height='132' alt='' loading='lazy' decoding='async'>          
+        <img src='assets/thumbs/ecml26.webp' width='220' height='160' alt='' loading='lazy' decoding='async'>          
     </td>
     <td style="padding:20px;width:75%;vertical-align:middle">
       <a href="https://link.springer.com/chapter/10.1007/978-3-032-37676-3_40" target="_blank">
@@ -404,7 +463,7 @@
     <td style="padding:5px;width:25%;vertical-align:middle">
       <div class="one">
         <div class="two" id='isbi_prompt'></div>
-        <img src='assets/thumbs/isbi_prompt.webp' width='220' height='132' alt='' loading='lazy' decoding='async'>          
+        <img src='assets/thumbs/isbi_prompt.webp' width='220' height='160' alt='' loading='lazy' decoding='async'>          
     </td>
     <td style="padding:20px;width:75%;vertical-align:middle">
       <a href="https://arxiv.org/abs/2601.16383" target="_blank">
@@ -443,7 +502,7 @@
     <td style="padding:5px;width:25%;vertical-align:middle">
       <div class="one">
         <div class="two" id='unicorn'></div>
-        <img src='assets/thumbs/unicorn.webp' width='220' height='132' alt='' loading='lazy' decoding='async'>          
+        <img src='assets/thumbs/unicorn.webp' width='220' height='160' alt='' loading='lazy' decoding='async'>          
     </td>
     <td style="padding:20px;width:75%;vertical-align:middle">
       <a href="https://openaccess.thecvf.com/content/WACV2026/html/Mandal_UniCoRN_Latent_Diffusion-based_Unified_Controllable_Image_Restoration_Network_across_Multiple_WACV_2026_paper.html" target="_blank">
@@ -473,6 +532,34 @@
       </tr>   
 </tbody></table>
 
+<table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;" class="publication-table highlight"><tbody>
+  <tr>
+    <td style="padding:5px;width:25%;vertical-align:middle">
+      <div class="one">
+        <div class="two" id='dystress'></div>
+        <img src='assets/thumbs/dystress.webp' width='220' height='160' alt='' loading='lazy' decoding='async'>          
+    </td>
+    <td style="padding:20px;width:75%;vertical-align:middle">
+      <a href="https://doi.org/10.1109/TAI.2024.3524979" target="_blank">
+        <papertitle>
+          Dynamically Scaled Temperature in Self-Supervised Contrastive Learning
+        </papertitle>
+      </a>
+      <br><br>Siladittya Manna, <strong>Soumitri Chattopadhyay</strong>, Rakesh Dey, Umapada Pal, Saumik Bhattacharya<br>
+      <conf><em><b>IEEE Transactions on Artificial Intelligence, 2025</b></em></conf>
+      <br><br>
+      <a href="https://doi.org/10.1109/TAI.2024.3524979" target="_blank">Paper</a>
+      /
+      <a href="https://arxiv.org/abs/2308.01140" target="_blank">arXiv</a>
+      /
+      <a href="https://github.com/sadimanna/DySTreSS" target="_blank">Code</a>
+      <p></p>
+      <p>
+        In contemporary self-supervised contrastive algorithms like SimCLR and MoCo, balancing attraction between semantically similar samples and repulsion between samples of different classes is primarily affected by hard negative samples. While the InfoNCE loss imposes penalties based on hardness, the temperature hyperparameter regulates those penalties and the trade-off between uniformity and tolerance. We improve InfoNCE for self-supervised learning with a cosine-similarity-dependent temperature scaling function that optimizes how samples are distributed in the feature space, and we provide mathematical analyses that support this dynamically scaled temperature. Experiments show that the proposed framework outperforms contrastive-loss-based self-supervised algorithms.
+      </p>
+      </tr>   
+</tbody></table>
+
 <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
   <tr>
   <td style="padding:10px;width:100%;vertical-align:middle">
@@ -486,7 +573,7 @@
     <td style="padding:5px;width:25%;vertical-align:middle">
       <div class="one">
         <div class="two" id='bmvc24'></div>
-        <img src='assets/thumbs/bmvc24.webp' width='220' height='132' alt='' loading='lazy' decoding='async'>          
+        <img src='assets/thumbs/bmvc24.webp' width='220' height='160' alt='' loading='lazy' decoding='async'>          
     </td>
     <td style="padding:20px;width:75%;vertical-align:middle">
       <a href="http://arxiv.org/abs/2409.01835" target="_blank">
@@ -520,7 +607,7 @@
     <td style="padding:5px;width:25%;vertical-align:middle">
       <div class="one">
         <div class="two" id='bmvc23'></div>
-        <img src='assets/thumbs/bmvc23.webp' width='220' height='132' alt='' loading='lazy' decoding='async'>          
+        <img src='assets/thumbs/bmvc23.webp' width='220' height='160' alt='' loading='lazy' decoding='async'>          
     </td>
     <td style="padding:20px;width:75%;vertical-align:middle">
       <a href="https://proceedings.bmvc2023.org/337/" target="_blank">
@@ -537,7 +624,7 @@
       <a href="https://youtu.be/sRvxV84hQ5U" target="_blank">Video</a>
       <p></p>
       <p>
-        The ability to retrieve a photo by mere free-hand sketching highlights the immense potential of Fine-grained sketch-based image retrieval (FG-SBIR). However, its rapid practical adoption, as well as scalability, is limited by the expense of acquiring faithful sketches for easily available photo counterparts. A solution to this problem is Active Learning, which could minimise the need for labeled sketches while maximising performance. Despite extensive studies in the field, there exists no work that utilises it for reducing sketching effort in FG-SBIR tasks. To this end, we propose a novel active learning sampling technique that drastically minimises the need for drawing photo sketches. Our proposed approach tackles the trade-off between uncertainty and diversity by utilising the relationship between the existing photo-sketch pair to a photo that does not have its sketch and augmenting this relation with its intermediate representations. Since our approach relies only on the underlying data distribution, it is agnostic of the modelling approach and hence is applicable to other cross-modal instance-level retrieval tasks as well. With experimentation over two publicly available fine-grained SBIR datasets ChairV2 and ShoeV2, we validate our approach and reveal its superiority over adapted baselines.</p>
+        The ability to retrieve a photo by mere free-hand sketching highlights the immense potential of Fine-grained sketch-based image retrieval (FG-SBIR). However, its rapid practical adoption, as well as scalability, is limited by the expense of acquiring faithful sketches for easily available photo counterparts. A solution to this problem is Active Learning, which could minimize the need for labeled sketches while maximizing performance. Despite extensive studies in the field, there exists no work that utilizes it for reducing sketching effort in FG-SBIR tasks. To this end, we propose a novel active learning sampling technique that drastically minimizes the need for drawing photo sketches. Our proposed approach tackles the trade-off between uncertainty and diversity by utilizing the relationship between the existing photo-sketch pair to a photo that does not have its sketch and augmenting this relation with its intermediate representations. Since our approach relies only on the underlying data distribution, it is agnostic of the modeling approach and hence is applicable to other cross-modal instance-level retrieval tasks as well. With experimentation over two publicly available fine-grained SBIR datasets ChairV2 and ShoeV2, we validate our approach and reveal its superiority over adapted baselines.</p>
   </tr>   
 </tbody></table>
 
@@ -546,7 +633,7 @@
     <td style="padding:5px;width:25%;vertical-align:middle">
       <div class="one">
         <div class="two" id='icip23'></div>
-        <img src='assets/thumbs/icip23.webp' width='220' height='132' alt='' loading='lazy' decoding='async'>          
+        <img src='assets/thumbs/icip23.webp' width='220' height='160' alt='' loading='lazy' decoding='async'>          
     </td>
     <td style="padding:20px;width:75%;vertical-align:middle">
       <a href="https://ieeexplore.ieee.org/document/10222058" target="_blank">
@@ -563,7 +650,7 @@
       <a href="https://youtu.be/XWDRrcBvyRE" target="_blank">Video</a>
       <p></p>
       <p>
-        The success of self-supervised learning (SSL) has mostly been attributed to the availability of unlabeled yet large-scale datasets. However, in a specialized domain such as medical imaging which is a lot different from natural images, the assumption of data availability is unrealistic and impractical, as the data itself is scanty and found in small databases, collected for specific prognosis tasks. To this end, we seek to investigate the applicability of self-supervised learning algorithms on small-scale medical imaging datasets. In particular, we evaluate 4 state-of-the-art SSL methods on three publicly accessible small medical imaging datasets. Our investigation reveals that in-domain low-resource SSL pre-training can yield competitive performance to transfer learning from large-scale datasets (such as ImageNet). Furthermore, we extensively analyse our empirical findings to provide valuable insights that can motivate for further research towards circumventing the need for pre-training on a large image corpus. To the best of our knowledge, this is the first attempt to holistically explore self-supervision on low-resource medical datasets.    </td>
+        The success of self-supervised learning (SSL) has mostly been attributed to the availability of unlabeled yet large-scale datasets. However, in a specialized domain such as medical imaging which is a lot different from natural images, the assumption of data availability is unrealistic and impractical, as the data itself is scanty and found in small databases, collected for specific prognosis tasks. To this end, we seek to investigate the applicability of self-supervised learning algorithms on small-scale medical imaging datasets. In particular, we evaluate 4 state-of-the-art SSL methods on three publicly accessible small medical imaging datasets. Our investigation reveals that in-domain low-resource SSL pre-training can yield competitive performance to transfer learning from large-scale datasets (such as ImageNet). Furthermore, we extensively analyze our empirical findings to provide valuable insights that can motivate for further research towards circumventing the need for pre-training on a large image corpus. To the best of our knowledge, this is the first attempt to holistically explore self-supervision on low-resource medical datasets.    </td>
   </tr>   
 </tbody></table>     
 
@@ -572,7 +659,7 @@
     <td style="padding:5px;width:25%;vertical-align:middle">
       <div class="one">
         <div class="two" id='speech23'></div>
-        <img src='assets/thumbs/interspeech23.webp' width='220' height='132' alt='' loading='lazy' decoding='async'>          
+        <img src='assets/thumbs/interspeech23.webp' width='220' height='160' alt='' loading='lazy' decoding='async'>          
     </td>
     <td style="padding:20px;width:75%;vertical-align:middle">
       <a href="https://www.isca-archive.org/interspeech_2023/deb23_interspeech.pdf" target="_blank">
@@ -588,7 +675,7 @@
 
       <p></p>
       <p>
-        Spoken languages often utilise intonation, rhythm, intensity, and structure, to communicate intention, which can be interpreted differently depending on the rhythm of speech of their utterance. These speech acts provide the foundation of communication and are unique in expression to the language. Recent advancements in attention-based models, demonstrating their ability to learn powerful representations from multilingual datasets, have performed well in speech tasks and are ideal to model specific tasks in low resource languages. Here, we develop a novel multimodal approach combining two models, wav2vec2.0 for audio and MarianMT for text translation, by using multimodal attention fusion to predict speech acts in our prepared Bengali speech corpus. We also show that our model BeAts (Bengali speech acts recognition using Multimodal Attention Fusion) significantly outperforms both the unimodal baseline using only speech data and a simpler bimodal fusion using both speech and text data.  </tr>   
+        Spoken languages often utilize intonation, rhythm, intensity, and structure, to communicate intention, which can be interpreted differently depending on the rhythm of speech of their utterance. These speech acts provide the foundation of communication and are unique in expression to the language. Recent advancements in attention-based models, demonstrating their ability to learn powerful representations from multilingual datasets, have performed well in speech tasks and are ideal to model specific tasks in low resource languages. Here, we develop a novel multimodal approach combining two models, wav2vec2.0 for audio and MarianMT for text translation, by using multimodal attention fusion to predict speech acts in our prepared Bengali speech corpus. We also show that our model BeAts (Bengali speech acts recognition using Multimodal Attention Fusion) significantly outperforms both the unimodal baseline using only speech data and a simpler bimodal fusion using both speech and text data.  </tr>   
   
 </tbody></table>
 
@@ -597,7 +684,7 @@
     <td style="padding:5px;width:25%;vertical-align:middle">
       <div class="one">
         <div class="two" id='cvprW23'></div>
-        <img src='assets/thumbs/cvprW23.webp' width='220' height='132' alt='' loading='lazy' decoding='async'>          
+        <img src='assets/thumbs/cvprW23.webp' width='220' height='160' alt='' loading='lazy' decoding='async'>          
     </td>
     <td style="padding:20px;width:75%;vertical-align:middle">
       <a href="https://openaccess.thecvf.com/content/CVPR2023W/ECV/html/Bhattacharyya_DeCAtt_Efficient_Vision_Transformers_With_Decorrelated_Attention_Heads_CVPRW_2023_paper.html" target="_blank">
@@ -624,7 +711,7 @@
     <td style="padding:5px;width:25%;vertical-align:middle">
       <div class="one">
         <div class="two" id='cvpr23'></div>
-        <img src='assets/thumbs/cvpr23.webp' width='220' height='132' alt='' loading='lazy' decoding='async'>          
+        <img src='assets/thumbs/cvpr23.webp' width='220' height='160' alt='' loading='lazy' decoding='async'>          
     </td>
     <td style="padding:20px;width:75%;vertical-align:middle">
       <a href="https://openaccess.thecvf.com/content/CVPR2023/html/Sain_Exploiting_Unlabelled_Photos_for_Stronger_Fine-Grained_SBIR_CVPR_2023_paper.html" target="_blank">
@@ -641,7 +728,7 @@
       <a href="https://www.youtube.com/watch?v=LyM-Mw9yPHE" target="_blank">Video</a>
       <p></p>
       <p>
-        This paper advances the fine-grained sketch-based image retrieval (FG-SBIR) literature by putting forward a strong baseline that overshoots prior state-of-the art by ~11%. This is not via complicated design though, but by addressing two critical issues facing the community (i) the gold standard triplet loss does not enforce holistic latent space geometry, and (ii) there are never enough sketches to train a high accuracy model. For the former, we propose a simple modification to the standard triplet loss, that explicitly enforces separation amongst photos/sketch instances. For the latter, we put forward a novel knowledge distillation module can leverage photo data for model training. Both modules are then plugged into a novel plug-n-playable training paradigm that allows for more stable training. More specifically, for (i) we employ an intra-modal triplet loss amongst sketches to bring sketches of the same instance closer from others, and one more amongst photos to push away different photo instances while bringing closer a structurally augmented version of the same photo (offering a gain of 4-6%). To tackle (ii), we first pre-train a teacher on the large set of unlabelled photos over the aforementioned intra-modal photo triplet loss. Then we distill the contextual similarity present amongst the instances in the teacher's embedding space to that in the student's embedding space, by matching the distribution over inter-feature distances of respective samples in both embedding spaces (delivering a further gain of 4-5%). Apart from outperforming prior arts significantly, our model also yields satisfactory results on generalising to new classes.    </p></td>
+        This paper advances the fine-grained sketch-based image retrieval (FG-SBIR) literature by putting forward a strong baseline that overshoots prior state-of-the art by ~11%. This is not via complicated design though, but by addressing two critical issues facing the community (i) the gold standard triplet loss does not enforce holistic latent space geometry, and (ii) there are never enough sketches to train a high accuracy model. For the former, we propose a simple modification to the standard triplet loss, that explicitly enforces separation among photos/sketch instances. For the latter, we put forward a novel knowledge distillation module can leverage photo data for model training. Both modules are then plugged into a novel plug-n-playable training paradigm that allows for more stable training. More specifically, for (i) we employ an intra-modal triplet loss among sketches to bring sketches of the same instance closer from others, and one more among photos to push away different photo instances while bringing closer a structurally augmented version of the same photo (offering a gain of 4-6%). To tackle (ii), we first pre-train a teacher on the large set of unlabeled photos over the aforementioned intra-modal photo triplet loss. Then we distill the contextual similarity present among the instances in the teacher's embedding space to that in the student's embedding space, by matching the distribution over inter-feature distances of respective samples in both embedding spaces (delivering a further gain of 4-5%). Apart from outperforming prior arts significantly, our model also yields satisfactory results on generalising to new classes.    </p></td>
   </tr>   
 </tbody></table> 
 
@@ -650,7 +737,7 @@
     <td style="padding:5px;width:25%;vertical-align:middle">
       <div class="one">
         <div class="two" id='icassp23'></div>
-        <img src='assets/thumbs/icassp23.webp' width='220' height='132' alt='' loading='lazy' decoding='async'>          
+        <img src='assets/thumbs/icassp23.webp' width='220' height='160' alt='' loading='lazy' decoding='async'>          
     </td>
     <td style="padding:20px;width:75%;vertical-align:middle">
       <a href="https://ieeexplore.ieee.org/abstract/document/10094869" target="_blank">
@@ -684,7 +771,7 @@
           <td style="padding:5px;width:25%;vertical-align:middle">
             <div class="one">
               <div class="two" id='icip22'></div>
-              <img src='assets/thumbs/icip22.webp' width='220' height='132' alt='' loading='lazy' decoding='async'>          
+              <img src='assets/thumbs/icip22.webp' width='220' height='160' alt='' loading='lazy' decoding='async'>          
           </td>
           <td style="padding:20px;width:75%;vertical-align:middle">
             <a href="https://ieeexplore.ieee.org/document/9897562" target="_blank">
@@ -709,7 +796,7 @@
           <td style="padding:5px;width:25%;vertical-align:middle">
             <div class="one">
               <div class="two" id='icpr22'></div>
-              <img src='assets/thumbs/icpr22.webp' width='220' height='132' alt='' loading='lazy' decoding='async'>          
+              <img src='assets/thumbs/icpr22.webp' width='220' height='160' alt='' loading='lazy' decoding='async'>          
           </td>
           <td style="padding:20px;width:75%;vertical-align:middle">
             <a href="https://ieeexplore.ieee.org/document/9956442" target="_blank">

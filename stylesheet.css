@@ -285,7 +285,7 @@ heading[id] {
 
 .publication-table .one {
   width: 220px;
-  height: 132px;
+  height: 160px;
   overflow: hidden;
   border-radius: 8px;
   background-color: var(--figure);
@@ -295,6 +295,10 @@ heading[id] {
   inset: 0;
   width: 100%;
   height: 100%;
+}
+
+.swap-frame .swap-full {
+  display: none;
 }
 
 .publication-table .one img {
@@ -327,11 +331,36 @@ heading[id] {
 
   .publication-table > tbody > tr > td:first-child:hover img {
     position: relative;
-    transform: scale(2);
+    transform: scale(2.5);
     z-index: 1000;
     border-radius: 6px;
     background-color: var(--figure);
     transition: transform .35s ease, z-index 0s linear 0s, background-color 0s linear 0s;
+  }
+
+  .publication-table > tbody > tr > td:first-child:hover .swap-frame {
+    overflow: visible;
+    z-index: 6;
+  }
+
+  .publication-table > tbody > tr > td:first-child:hover .swap-frame .swap-thumb {
+    transform: none;
+  }
+
+  .publication-table > tbody > tr > td:first-child:hover .swap-frame .swap-full {
+    display: block;
+    position: absolute;
+    left: 0;
+    top: 50%;
+    width: 720px;
+    height: auto;
+    max-width: none;
+    max-height: none;
+    transform: translateY(-50%);
+    z-index: 1001;
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 10px 28px rgba(0, 0, 0, 0.28);
   }
 }
 
